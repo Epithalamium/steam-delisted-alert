@@ -1,40 +1,7 @@
 {
-  "updated_at": "2026-12-16T15:15:43.783205614Z",
+  "updated_at": "2026-12-16T15:50:04.518647653Z",
   "is_initial": false,
-  "count": 2,
+  "count": 0,
   "total_known": 323,
-  "games": [
-    {
-      "appid": "2230290",
-      "name": "DADOO: Twists, Turns, and Mischiefs",
-      "description": "Will be removed from Steam soon.",
-      "store_url": "https://store.steampowered.com/app/2230290",
-      "steamdb_url": "https://steamdb.info/app/2230290/",
-      "tracker_url": "https://steam-tracker.com/app/2230290/",
-      "source_url": "https://store.steampowered.com/news/app/2230290/view/716798804316127402",
-      "item_type": "0",
-      "release_state": "released",
-      "released": "03/2024",
-      "posted": "12/2026",
-      "posted_sort": "2026-12-16 07:25:56",
-      "estimate": "December 16, 2026",
-      "diff": "0 days"
-    },
-    {
-      "appid": "2910830",
-      "name": "Feed",
-      "description": "Will be removed from Steam soon.",
-      "store_url": "https://store.steampowered.com/app/2910830",
-      "steamdb_url": "https://steamdb.info/app/2910830/",
-      "tracker_url": "https://steam-tracker.com/app/2910830/",
-      "source_url": "https://store.steampowered.com/news/app/2910830/view/711169304784011416",
-      "item_type": "0",
-      "release_state": "released",
-      "released": "07/2024",
-      "posted": "12/2026",
-      "posted_sort": "2026-12-16 03:35:12",
-      "estimate": "December 16, 2026",
-      "diff": "0 days"
-    }
-  ]
+  "games": []
 }
