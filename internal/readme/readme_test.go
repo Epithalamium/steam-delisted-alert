@@ -32,11 +32,17 @@ func TestRender_WithGamesAndEscaping(t *testing.T) {
 	}
 
 	out := string(Render(snap))
+	if !strings.Contains(out, "| Game | AppID | Description | Estimate | Diff |") {
+		t.Errorf("unexpected table header:\n%s", out)
+	}
 	if !strings.Contains(out, `[NBA 2K27 \| Deluxe \[Edition\]](https://store.steampowered.com/app/4356430)`) {
 		t.Errorf("expected escaped Steam store link in README, got:\n%s", out)
 	}
-	if !strings.Contains(out, `Online services end \| soon ([來源](https://example.com/source))`) {
+	if !strings.Contains(out, `Online services end \| soon ([Source](https://example.com/source))`) {
 		t.Errorf("expected escaped description with source link in README, got:\n%s", out)
+	}
+	if strings.Contains(out, "Released") || strings.Contains(out, "Posted") {
+		t.Errorf("Released/Posted columns should not be present:\n%s", out)
 	}
 }
 
@@ -50,7 +56,7 @@ func TestRender_EmptyNewGames(t *testing.T) {
 	}
 
 	out := string(Render(snap))
-	if !strings.Contains(out, "本次檢查無新增處於危險區的 Recommended 遊戲") {
+	if !strings.Contains(out, "No newly added games in this check.") {
 		t.Errorf("expected empty-state message in README, got:\n%s", out)
 	}
 }
