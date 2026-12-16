@@ -1,0 +1,6 @@
+# Temporary atomic-write files
+.tmp-*
+data/.tmp-*
+
+# OS files
+.DS_Store

@@ -1,0 +1,2253 @@
+{
+  "updated_at": "2026-12-16T14:47:40.790247Z",
+  "total": 321,
+  "apps": {
+    "1000310": {
+      "appid": "1000310",
+      "name": "人气动漫大乱斗",
+      "store_url": "https://store.steampowered.com/app/1000310",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1003370": {
+      "appid": "1003370",
+      "name": "Graywalkers: Purgatory",
+      "store_url": "https://store.steampowered.com/app/1003370",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1007740": {
+      "appid": "1007740",
+      "name": "Refight:The Last Warship",
+      "store_url": "https://store.steampowered.com/app/1007740",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1011650": {
+      "appid": "1011650",
+      "name": "flyingshapes - Next Generation VR CAD",
+      "store_url": "https://store.steampowered.com/app/1011650",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1011990": {
+      "appid": "1011990",
+      "name": "Dies irae ~Interview with Kaziklu Bey~",
+      "store_url": "https://store.steampowered.com/app/1011990",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "10150": {
+      "appid": "10150",
+      "name": "Prototype",
+      "store_url": "https://store.steampowered.com/app/10150",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1026370": {
+      "appid": "1026370",
+      "name": "My Fair Princess",
+      "store_url": "https://store.steampowered.com/app/1026370",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1032270": {
+      "appid": "1032270",
+      "name": "Kill The Censored",
+      "store_url": "https://store.steampowered.com/app/1032270",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1040610": {
+      "appid": "1040610",
+      "name": "Zero One / 杀戮世界",
+      "store_url": "https://store.steampowered.com/app/1040610",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1042560": {
+      "appid": "1042560",
+      "name": "Castle Legend：Devil Awakening",
+      "store_url": "https://store.steampowered.com/app/1042560",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1046470": {
+      "appid": "1046470",
+      "name": "Deep the Game",
+      "store_url": "https://store.steampowered.com/app/1046470",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1046610": {
+      "appid": "1046610",
+      "name": "foreverloops BEATS",
+      "store_url": "https://store.steampowered.com/app/1046610",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1046980": {
+      "appid": "1046980",
+      "name": "HORGIHUGH (ホーギーヒュー)",
+      "store_url": "https://store.steampowered.com/app/1046980",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1052540": {
+      "appid": "1052540",
+      "name": "Toolboy",
+      "store_url": "https://store.steampowered.com/app/1052540",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1056420": {
+      "appid": "1056420",
+      "name": "Azure Wing: Rising Gale",
+      "store_url": "https://store.steampowered.com/app/1056420",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1063770": {
+      "appid": "1063770",
+      "name": "Pew Dew Redemption",
+      "store_url": "https://store.steampowered.com/app/1063770",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1073440": {
+      "appid": "1073440",
+      "name": "コイカツ / Koikatsu Party",
+      "store_url": "https://store.steampowered.com/app/1073440",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1076130": {
+      "appid": "1076130",
+      "name": "fox soldier",
+      "store_url": "https://store.steampowered.com/app/1076130",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1083000": {
+      "appid": "1083000",
+      "name": "The Last Town",
+      "store_url": "https://store.steampowered.com/app/1083000",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1084710": {
+      "appid": "1084710",
+      "name": "Climbros",
+      "store_url": "https://store.steampowered.com/app/1084710",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1088710": {
+      "appid": "1088710",
+      "name": "Yakuza 3 Remastered",
+      "store_url": "https://store.steampowered.com/app/1088710",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1088800": {
+      "appid": "1088800",
+      "name": "Horror Ville Maze Escape",
+      "store_url": "https://store.steampowered.com/app/1088800",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1103210": {
+      "appid": "1103210",
+      "name": "We Become What We Behold",
+      "store_url": "https://store.steampowered.com/app/1103210",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1105410": {
+      "appid": "1105410",
+      "name": "Shine's Adventures 2 (Zombie Attack)",
+      "store_url": "https://store.steampowered.com/app/1105410",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1105730": {
+      "appid": "1105730",
+      "name": "HANGMAN",
+      "store_url": "https://store.steampowered.com/app/1105730",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1107920": {
+      "appid": "1107920",
+      "name": "8bit Pigeon Hunter",
+      "store_url": "https://store.steampowered.com/app/1107920",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1110100": {
+      "appid": "1110100",
+      "name": "Power Rangers: Battle for the Grid",
+      "store_url": "https://store.steampowered.com/app/1110100",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1114700": {
+      "appid": "1114700",
+      "name": "Fight For Freedom",
+      "store_url": "https://store.steampowered.com/app/1114700",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1117090": {
+      "appid": "1117090",
+      "name": "Purple Place - Classic Games",
+      "store_url": "https://store.steampowered.com/app/1117090",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1118730": {
+      "appid": "1118730",
+      "name": "Super Lee World",
+      "store_url": "https://store.steampowered.com/app/1118730",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1150480": {
+      "appid": "1150480",
+      "name": "Micro Car Crash Online Le Go!",
+      "store_url": "https://store.steampowered.com/app/1150480",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1153710": {
+      "appid": "1153710",
+      "name": "Inspector - 生化战警",
+      "store_url": "https://store.steampowered.com/app/1153710",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1157130": {
+      "appid": "1157130",
+      "name": "Start Button",
+      "store_url": "https://store.steampowered.com/app/1157130",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1177170": {
+      "appid": "1177170",
+      "name": "Pooplers",
+      "store_url": "https://store.steampowered.com/app/1177170",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1185680": {
+      "appid": "1185680",
+      "name": "White Wings ホワイトウィングス",
+      "store_url": "https://store.steampowered.com/app/1185680",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1194930": {
+      "appid": "1194930",
+      "name": "Blackthorn Arena",
+      "store_url": "https://store.steampowered.com/app/1194930",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1197060": {
+      "appid": "1197060",
+      "name": "FUNGI",
+      "store_url": "https://store.steampowered.com/app/1197060",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1207850": {
+      "appid": "1207850",
+      "name": "Project RTD: Random Tower Defense PvP",
+      "store_url": "https://store.steampowered.com/app/1207850",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1239940": {
+      "appid": "1239940",
+      "name": "Greed: Abandoned Dogs",
+      "store_url": "https://store.steampowered.com/app/1239940",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1245480": {
+      "appid": "1245480",
+      "name": "SYNDUALITY Echo of Ada",
+      "store_url": "https://store.steampowered.com/app/1245480",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1249800": {
+      "appid": "1249800",
+      "name": "Xuan-Yuan Sword VII",
+      "store_url": "https://store.steampowered.com/app/1249800",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "12500": {
+      "appid": "12500",
+      "name": "Puzzle Quest",
+      "store_url": "https://store.steampowered.com/app/12500",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1250650": {
+      "appid": "1250650",
+      "name": "AI＊Shoujo/AI＊少女",
+      "store_url": "https://store.steampowered.com/app/1250650",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1258040": {
+      "appid": "1258040",
+      "name": "Super Bernie World",
+      "store_url": "https://store.steampowered.com/app/1258040",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1262600": {
+      "appid": "1262600",
+      "name": "Need for Speed™ Rivals",
+      "store_url": "https://store.steampowered.com/app/1262600",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1275350": {
+      "appid": "1275350",
+      "name": "Ninja Kiwi Archive",
+      "store_url": "https://store.steampowered.com/app/1275350",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1276810": {
+      "appid": "1276810",
+      "name": "The Outbound Ghost",
+      "store_url": "https://store.steampowered.com/app/1276810",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1277530": {
+      "appid": "1277530",
+      "name": "BLACK STIGMA",
+      "store_url": "https://store.steampowered.com/app/1277530",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1282740": {
+      "appid": "1282740",
+      "name": "CNDL",
+      "store_url": "https://store.steampowered.com/app/1282740",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1283770": {
+      "appid": "1283770",
+      "name": "Grey Skies: A War of the Worlds Story",
+      "store_url": "https://store.steampowered.com/app/1283770",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1286320": {
+      "appid": "1286320",
+      "name": "Exoprimal",
+      "store_url": "https://store.steampowered.com/app/1286320",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1292720": {
+      "appid": "1292720",
+      "name": "Type Up",
+      "store_url": "https://store.steampowered.com/app/1292720",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1310970": {
+      "appid": "1310970",
+      "name": "RussianPunk 2007",
+      "store_url": "https://store.steampowered.com/app/1310970",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1313": {
+      "appid": "1313",
+      "name": "SiN Gold",
+      "store_url": "https://store.steampowered.com/app/1313",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1332460": {
+      "appid": "1332460",
+      "name": "足球梦之队",
+      "store_url": "https://store.steampowered.com/app/1332460",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1341330": {
+      "appid": "1341330",
+      "name": "Gatewalkers (Alpha)",
+      "store_url": "https://store.steampowered.com/app/1341330",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1344070": {
+      "appid": "1344070",
+      "name": "Trollhunters: Defenders of Arcadia",
+      "store_url": "https://store.steampowered.com/app/1344070",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1367580": {
+      "appid": "1367580",
+      "name": "GiseiHero",
+      "store_url": "https://store.steampowered.com/app/1367580",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1412820": {
+      "appid": "1412820",
+      "name": "Grimace Run",
+      "store_url": "https://store.steampowered.com/app/1412820",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1417340": {
+      "appid": "1417340",
+      "name": "Werewolf Online",
+      "store_url": "https://store.steampowered.com/app/1417340",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1423600": {
+      "appid": "1423600",
+      "name": "BLUE REFLECTION: Second Light",
+      "store_url": "https://store.steampowered.com/app/1423600",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1432260": {
+      "appid": "1432260",
+      "name": "The Surfeit: Episode 1",
+      "store_url": "https://store.steampowered.com/app/1432260",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1448260": {
+      "appid": "1448260",
+      "name": "下一站江湖Ⅰ",
+      "store_url": "https://store.steampowered.com/app/1448260",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1450150": {
+      "appid": "1450150",
+      "name": "Durka Simulator",
+      "store_url": "https://store.steampowered.com/app/1450150",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1451950": {
+      "appid": "1451950",
+      "name": "Street Outlaws 2: Winner Takes All",
+      "store_url": "https://store.steampowered.com/app/1451950",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1464420": {
+      "appid": "1464420",
+      "name": "Tower",
+      "store_url": "https://store.steampowered.com/app/1464420",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1465200": {
+      "appid": "1465200",
+      "name": "Broken Ecchi Gallery",
+      "store_url": "https://store.steampowered.com/app/1465200",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1482620": {
+      "appid": "1482620",
+      "name": "Slappyball",
+      "store_url": "https://store.steampowered.com/app/1482620",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1499900": {
+      "appid": "1499900",
+      "name": "Chat Millions",
+      "store_url": "https://store.steampowered.com/app/1499900",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1543990": {
+      "appid": "1543990",
+      "name": "Project Blue Book: Hidden Mysteries",
+      "store_url": "https://store.steampowered.com/app/1543990",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1577150": {
+      "appid": "1577150",
+      "name": "Tafl Champions: Ancient Chess",
+      "store_url": "https://store.steampowered.com/app/1577150",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1588540": {
+      "appid": "1588540",
+      "name": "Special Force Legion of Monsters",
+      "store_url": "https://store.steampowered.com/app/1588540",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1590320": {
+      "appid": "1590320",
+      "name": "Bro Falls: Ultimate Showdown",
+      "store_url": "https://store.steampowered.com/app/1590320",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1594400": {
+      "appid": "1594400",
+      "name": "GAI Stops Auto: Right Version",
+      "store_url": "https://store.steampowered.com/app/1594400",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1599130": {
+      "appid": "1599130",
+      "name": "Pavel Repin's Collection",
+      "store_url": "https://store.steampowered.com/app/1599130",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1620030": {
+      "appid": "1620030",
+      "name": "Avatar: The Last Airbender - Quest for Balance",
+      "store_url": "https://store.steampowered.com/app/1620030",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1631080": {
+      "appid": "1631080",
+      "name": "HoneySelect2Libido DX",
+      "store_url": "https://store.steampowered.com/app/1631080",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1633410": {
+      "appid": "1633410",
+      "name": "Cyborpunk Crisis",
+      "store_url": "https://store.steampowered.com/app/1633410",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1640260": {
+      "appid": "1640260",
+      "name": "ChineseZodiac",
+      "store_url": "https://store.steampowered.com/app/1640260",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1644990": {
+      "appid": "1644990",
+      "name": "Be Funny Now!",
+      "store_url": "https://store.steampowered.com/app/1644990",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1659600": {
+      "appid": "1659600",
+      "name": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+      "store_url": "https://store.steampowered.com/app/1659600",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1734270": {
+      "appid": "1734270",
+      "name": "Royal Frontier",
+      "store_url": "https://store.steampowered.com/app/1734270",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1755210": {
+      "appid": "1755210",
+      "name": "Desktop Pop It and Simple Dimple",
+      "store_url": "https://store.steampowered.com/app/1755210",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1785650": {
+      "appid": "1785650",
+      "name": "TopSpin 2K25",
+      "store_url": "https://store.steampowered.com/app/1785650",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1797680": {
+      "appid": "1797680",
+      "name": "Wee Tanks!",
+      "store_url": "https://store.steampowered.com/app/1797680",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1812280": {
+      "appid": "1812280",
+      "name": "Cave Story's Secret Santa",
+      "store_url": "https://store.steampowered.com/app/1812280",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1843310": {
+      "appid": "1843310",
+      "name": "FUNKO FUSION",
+      "store_url": "https://store.steampowered.com/app/1843310",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1860150": {
+      "appid": "1860150",
+      "name": "Operation8 Project",
+      "store_url": "https://store.steampowered.com/app/1860150",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1880710": {
+      "appid": "1880710",
+      "name": "Tuition Academia",
+      "store_url": "https://store.steampowered.com/app/1880710",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1896870": {
+      "appid": "1896870",
+      "name": "Sodom-R",
+      "store_url": "https://store.steampowered.com/app/1896870",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1903270": {
+      "appid": "1903270",
+      "name": "Sunset World Online",
+      "store_url": "https://store.steampowered.com/app/1903270",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1934810": {
+      "appid": "1934810",
+      "name": "驯龙物语",
+      "store_url": "https://store.steampowered.com/app/1934810",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1934930": {
+      "appid": "1934930",
+      "name": "Conquest Emperor",
+      "store_url": "https://store.steampowered.com/app/1934930",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1955980": {
+      "appid": "1955980",
+      "name": "Arsilon",
+      "store_url": "https://store.steampowered.com/app/1955980",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1959280": {
+      "appid": "1959280",
+      "name": "Over Jump Rally",
+      "store_url": "https://store.steampowered.com/app/1959280",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1972820": {
+      "appid": "1972820",
+      "name": "Suicide Guy Deluxe Plus",
+      "store_url": "https://store.steampowered.com/app/1972820",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "1986250": {
+      "appid": "1986250",
+      "name": "ヒロイン忍法帖 姫影・ 壱／Pretty Ninja HIMEKAGE_01",
+      "store_url": "https://store.steampowered.com/app/1986250",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "203290": {
+      "appid": "203290",
+      "name": "America's Army: Proving Grounds",
+      "store_url": "https://store.steampowered.com/app/203290",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2051820": {
+      "appid": "2051820",
+      "name": "Yakuza Undisputed",
+      "store_url": "https://store.steampowered.com/app/2051820",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "207490": {
+      "appid": "207490",
+      "name": "Rayman Origins",
+      "store_url": "https://store.steampowered.com/app/207490",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2075240": {
+      "appid": "2075240",
+      "name": "Baby Shark™: Sing \u0026 Swim Party",
+      "store_url": "https://store.steampowered.com/app/2075240",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2104760": {
+      "appid": "2104760",
+      "name": "The Absolute Destroyer",
+      "store_url": "https://store.steampowered.com/app/2104760",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "210950": {
+      "appid": "210950",
+      "name": "Rune Classic",
+      "store_url": "https://store.steampowered.com/app/210950",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2131430": {
+      "appid": "2131430",
+      "name": "Wings of The Universe",
+      "store_url": "https://store.steampowered.com/app/2131430",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2162380": {
+      "appid": "2162380",
+      "name": "Larcenauts Spectator Mode",
+      "store_url": "https://store.steampowered.com/app/2162380",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2173920": {
+      "appid": "2173920",
+      "name": "Demon's Wrath",
+      "store_url": "https://store.steampowered.com/app/2173920",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2189860": {
+      "appid": "2189860",
+      "name": "Outer Terror",
+      "store_url": "https://store.steampowered.com/app/2189860",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2215260": {
+      "appid": "2215260",
+      "name": "Scott Pilgrim vs The World",
+      "store_url": "https://store.steampowered.com/app/2215260",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2240390": {
+      "appid": "2240390",
+      "name": "Celebrity Kombat",
+      "store_url": "https://store.steampowered.com/app/2240390",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "224940": {
+      "appid": "224940",
+      "name": "Legacy of Kain: Soul Reaver 2 (2001)",
+      "store_url": "https://store.steampowered.com/app/224940",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2269330": {
+      "appid": "2269330",
+      "name": "Megan Thee Stallion AmazeVR Concert",
+      "store_url": "https://store.steampowered.com/app/2269330",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2282650": {
+      "appid": "2282650",
+      "name": "Holiday Party: Mascot Brawl",
+      "store_url": "https://store.steampowered.com/app/2282650",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2288080": {
+      "appid": "2288080",
+      "name": "Maumau and the Labyrinth",
+      "store_url": "https://store.steampowered.com/app/2288080",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2288340": {
+      "appid": "2288340",
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "store_url": "https://store.steampowered.com/app/2288340",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2293780": {
+      "appid": "2293780",
+      "name": "Faster Racer Boom Boom",
+      "store_url": "https://store.steampowered.com/app/2293780",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2361390": {
+      "appid": "2361390",
+      "name": "全球戒备",
+      "store_url": "https://store.steampowered.com/app/2361390",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2363930": {
+      "appid": "2363930",
+      "name": "Evil is Back",
+      "store_url": "https://store.steampowered.com/app/2363930",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2364540": {
+      "appid": "2364540",
+      "name": "Invaders",
+      "store_url": "https://store.steampowered.com/app/2364540",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2385530": {
+      "appid": "2385530",
+      "name": "PGA TOUR 2K25",
+      "store_url": "https://store.steampowered.com/app/2385530",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "242880": {
+      "appid": "242880",
+      "name": "Sir, You Are Being Hunted",
+      "store_url": "https://store.steampowered.com/app/242880",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2452220": {
+      "appid": "2452220",
+      "name": "Sevyal",
+      "store_url": "https://store.steampowered.com/app/2452220",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2468560": {
+      "appid": "2468560",
+      "name": "Tay Son Dynasty",
+      "store_url": "https://store.steampowered.com/app/2468560",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "246980": {
+      "appid": "246980",
+      "name": "InFlux",
+      "store_url": "https://store.steampowered.com/app/246980",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2483220": {
+      "appid": "2483220",
+      "name": "LivingDollsRebirth",
+      "store_url": "https://store.steampowered.com/app/2483220",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2487680": {
+      "appid": "2487680",
+      "name": "Burger Kombat",
+      "store_url": "https://store.steampowered.com/app/2487680",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2520950": {
+      "appid": "2520950",
+      "name": "The Light in the Darkness",
+      "store_url": "https://store.steampowered.com/app/2520950",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "253840": {
+      "appid": "253840",
+      "name": "Shantae: Half-Genie Hero",
+      "store_url": "https://store.steampowered.com/app/253840",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2558200": {
+      "appid": "2558200",
+      "name": "Call of Sentinels",
+      "store_url": "https://store.steampowered.com/app/2558200",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "257510": {
+      "appid": "257510",
+      "name": "The Talos Principle",
+      "store_url": "https://store.steampowered.com/app/257510",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2587170": {
+      "appid": "2587170",
+      "name": "Railbreak",
+      "store_url": "https://store.steampowered.com/app/2587170",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2661260": {
+      "appid": "2661260",
+      "name": "Glitched Out",
+      "store_url": "https://store.steampowered.com/app/2661260",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2676820": {
+      "appid": "2676820",
+      "name": "无畏舰队：炮火战争",
+      "store_url": "https://store.steampowered.com/app/2676820",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "26800": {
+      "appid": "26800",
+      "name": "Braid",
+      "store_url": "https://store.steampowered.com/app/26800",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2700090": {
+      "appid": "2700090",
+      "name": "Harmony in the Wild",
+      "store_url": "https://store.steampowered.com/app/2700090",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "271920": {
+      "appid": "271920",
+      "name": "Worlds Adrift Island Creator",
+      "store_url": "https://store.steampowered.com/app/271920",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2723620": {
+      "appid": "2723620",
+      "name": "DunJumb",
+      "store_url": "https://store.steampowered.com/app/2723620",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2730180": {
+      "appid": "2730180",
+      "name": "A Liminal Place",
+      "store_url": "https://store.steampowered.com/app/2730180",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2807870": {
+      "appid": "2807870",
+      "name": "Darkness Ritual: Impasse",
+      "store_url": "https://store.steampowered.com/app/2807870",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2811580": {
+      "appid": "2811580",
+      "name": "文若九洲记：艳欲之乡",
+      "store_url": "https://store.steampowered.com/app/2811580",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2816870": {
+      "appid": "2816870",
+      "name": "Mighty Morphin Power Rangers: Rita's Rewind",
+      "store_url": "https://store.steampowered.com/app/2816870",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2832220": {
+      "appid": "2832220",
+      "name": "Theme Park Architect",
+      "store_url": "https://store.steampowered.com/app/2832220",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "284050": {
+      "appid": "284050",
+      "name": "Sanitarium (Legacy)",
+      "store_url": "https://store.steampowered.com/app/284050",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2848680": {
+      "appid": "2848680",
+      "name": "Landmaster",
+      "store_url": "https://store.steampowered.com/app/2848680",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "285160": {
+      "appid": "285160",
+      "name": "LEGO® The Hobbit™",
+      "store_url": "https://store.steampowered.com/app/285160",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2856930": {
+      "appid": "2856930",
+      "name": "PixelCaves",
+      "store_url": "https://store.steampowered.com/app/2856930",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2859870": {
+      "appid": "2859870",
+      "name": "Duel of games",
+      "store_url": "https://store.steampowered.com/app/2859870",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2878960": {
+      "appid": "2878960",
+      "name": "WWE 2K25",
+      "store_url": "https://store.steampowered.com/app/2878960",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2879030": {
+      "appid": "2879030",
+      "name": "AX : PORTAL SLAYERS",
+      "store_url": "https://store.steampowered.com/app/2879030",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2888190": {
+      "appid": "2888190",
+      "name": "SoundKilla",
+      "store_url": "https://store.steampowered.com/app/2888190",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "2894820": {
+      "appid": "2894820",
+      "name": "Velvet Bite: Softly, with Teeth",
+      "store_url": "https://store.steampowered.com/app/2894820",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "290000": {
+      "appid": "290000",
+      "name": "DubWars",
+      "store_url": "https://store.steampowered.com/app/290000",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "293880": {
+      "appid": "293880",
+      "name": "Dark Scavenger",
+      "store_url": "https://store.steampowered.com/app/293880",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3018890": {
+      "appid": "3018890",
+      "name": "The ultimate Math teaching game",
+      "store_url": "https://store.steampowered.com/app/3018890",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3032460": {
+      "appid": "3032460",
+      "name": "PinDrop",
+      "store_url": "https://store.steampowered.com/app/3032460",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "305840": {
+      "appid": "305840",
+      "name": "Shallow Space",
+      "store_url": "https://store.steampowered.com/app/305840",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3066920": {
+      "appid": "3066920",
+      "name": "Nuke Bomberman",
+      "store_url": "https://store.steampowered.com/app/3066920",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "307050": {
+      "appid": "307050",
+      "name": "Shan Gui",
+      "store_url": "https://store.steampowered.com/app/307050",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3082770": {
+      "appid": "3082770",
+      "name": "BombMaze",
+      "store_url": "https://store.steampowered.com/app/3082770",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3101920": {
+      "appid": "3101920",
+      "name": "Empire: Sound of the North",
+      "store_url": "https://store.steampowered.com/app/3101920",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3185460": {
+      "appid": "3185460",
+      "name": "Fap\u0026Click",
+      "store_url": "https://store.steampowered.com/app/3185460",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3189010": {
+      "appid": "3189010",
+      "name": "The Mansion of The Macabre",
+      "store_url": "https://store.steampowered.com/app/3189010",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "319970": {
+      "appid": "319970",
+      "name": "The Detail",
+      "store_url": "https://store.steampowered.com/app/319970",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3213300": {
+      "appid": "3213300",
+      "name": "DUST II | The Infinite Zero Point",
+      "store_url": "https://store.steampowered.com/app/3213300",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "322080": {
+      "appid": "322080",
+      "name": "Disorder",
+      "store_url": "https://store.steampowered.com/app/322080",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3231900": {
+      "appid": "3231900",
+      "name": "Go Babies",
+      "store_url": "https://store.steampowered.com/app/3231900",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "327260": {
+      "appid": "327260",
+      "name": "Super Life of Pixel",
+      "store_url": "https://store.steampowered.com/app/327260",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3277530": {
+      "appid": "3277530",
+      "name": "Aeonic",
+      "store_url": "https://store.steampowered.com/app/3277530",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "329280": {
+      "appid": "329280",
+      "name": "Avalon Lords: Dawn Rises",
+      "store_url": "https://store.steampowered.com/app/329280",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3301040": {
+      "appid": "3301040",
+      "name": "FANTATALE",
+      "store_url": "https://store.steampowered.com/app/3301040",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3308800": {
+      "appid": "3308800",
+      "name": "Galactic Vanguard",
+      "store_url": "https://store.steampowered.com/app/3308800",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3333850": {
+      "appid": "3333850",
+      "name": "Arkheron",
+      "store_url": "https://store.steampowered.com/app/3333850",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3352750": {
+      "appid": "3352750",
+      "name": "Kings of Emperor Bonaparte",
+      "store_url": "https://store.steampowered.com/app/3352750",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3362120": {
+      "appid": "3362120",
+      "name": "Youxing continent",
+      "store_url": "https://store.steampowered.com/app/3362120",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "336220": {
+      "appid": "336220",
+      "name": "ORBITOR",
+      "store_url": "https://store.steampowered.com/app/336220",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3392700": {
+      "appid": "3392700",
+      "name": "Geopogo Cities",
+      "store_url": "https://store.steampowered.com/app/3392700",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "339610": {
+      "appid": "339610",
+      "name": "FreeStyle 2: Street Basketball",
+      "store_url": "https://store.steampowered.com/app/339610",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "340810": {
+      "appid": "340810",
+      "name": "Deepworld",
+      "store_url": "https://store.steampowered.com/app/340810",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3432510": {
+      "appid": "3432510",
+      "name": "Jianghu Diary",
+      "store_url": "https://store.steampowered.com/app/3432510",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3452280": {
+      "appid": "3452280",
+      "name": "The Solitude Project",
+      "store_url": "https://store.steampowered.com/app/3452280",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3472040": {
+      "appid": "3472040",
+      "name": "NBA 2K26",
+      "store_url": "https://store.steampowered.com/app/3472040",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "350210": {
+      "appid": "350210",
+      "name": "Mighty Switch Force! Academy",
+      "store_url": "https://store.steampowered.com/app/350210",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3521810": {
+      "appid": "3521810",
+      "name": "Team Buddies",
+      "store_url": "https://store.steampowered.com/app/3521810",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3572830": {
+      "appid": "3572830",
+      "name": "西游降魔",
+      "store_url": "https://store.steampowered.com/app/3572830",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3590": {
+      "appid": "3590",
+      "name": "Plants vs. Zombies: Game of the Year",
+      "store_url": "https://store.steampowered.com/app/3590",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3600820": {
+      "appid": "3600820",
+      "name": "In Gehenna Fantasy Heroine Edition",
+      "store_url": "https://store.steampowered.com/app/3600820",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "364380": {
+      "appid": "364380",
+      "name": "CINEVEO - Virtual Reality Cinema",
+      "store_url": "https://store.steampowered.com/app/364380",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3650490": {
+      "appid": "3650490",
+      "name": "Oikizo",
+      "store_url": "https://store.steampowered.com/app/3650490",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3652860": {
+      "appid": "3652860",
+      "name": "東方エターナルフロンティア(TouhouEternalFrontier)",
+      "store_url": "https://store.steampowered.com/app/3652860",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "365760": {
+      "appid": "365760",
+      "name": "Vektor Wars",
+      "store_url": "https://store.steampowered.com/app/365760",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "366970": {
+      "appid": "366970",
+      "name": "Mighty Switch Force! Hyper Drive Edition",
+      "store_url": "https://store.steampowered.com/app/366970",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3700250": {
+      "appid": "3700250",
+      "name": "Master of Piece: Prologue",
+      "store_url": "https://store.steampowered.com/app/3700250",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3717070": {
+      "appid": "3717070",
+      "name": "WWE 2K26",
+      "store_url": "https://store.steampowered.com/app/3717070",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3730100": {
+      "appid": "3730100",
+      "name": "Whispers from the Star",
+      "store_url": "https://store.steampowered.com/app/3730100",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3752720": {
+      "appid": "3752720",
+      "name": "PONG EMOTIONAL",
+      "store_url": "https://store.steampowered.com/app/3752720",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "377300": {
+      "appid": "377300",
+      "name": "Thunder Tier One",
+      "store_url": "https://store.steampowered.com/app/377300",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3790770": {
+      "appid": "3790770",
+      "name": "Panzer Kliker",
+      "store_url": "https://store.steampowered.com/app/3790770",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "379980": {
+      "appid": "379980",
+      "name": "Panzermadels: Tank Dating Simulator",
+      "store_url": "https://store.steampowered.com/app/379980",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "381640": {
+      "appid": "381640",
+      "name": "Allods Online RU",
+      "store_url": "https://store.steampowered.com/app/381640",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3833930": {
+      "appid": "3833930",
+      "name": "Silent Cleaning",
+      "store_url": "https://store.steampowered.com/app/3833930",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3835530": {
+      "appid": "3835530",
+      "name": "Fenrir Banquet",
+      "store_url": "https://store.steampowered.com/app/3835530",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "38430": {
+      "appid": "38430",
+      "name": "Kingpin",
+      "store_url": "https://store.steampowered.com/app/38430",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "388960": {
+      "appid": "388960",
+      "name": "Torn Tales",
+      "store_url": "https://store.steampowered.com/app/388960",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3915180": {
+      "appid": "3915180",
+      "name": "史小坑的黑暗料理",
+      "store_url": "https://store.steampowered.com/app/3915180",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3953490": {
+      "appid": "3953490",
+      "name": "Infinite Fantasy Battlefront",
+      "store_url": "https://store.steampowered.com/app/3953490",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3957240": {
+      "appid": "3957240",
+      "name": "Sail Girl",
+      "store_url": "https://store.steampowered.com/app/3957240",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "3985460": {
+      "appid": "3985460",
+      "name": "Football Club Manager 26 LIVE",
+      "store_url": "https://store.steampowered.com/app/3985460",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4005490": {
+      "appid": "4005490",
+      "name": "Nightmares",
+      "store_url": "https://store.steampowered.com/app/4005490",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4033710": {
+      "appid": "4033710",
+      "name": "The Butcher's Village™",
+      "store_url": "https://store.steampowered.com/app/4033710",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4035300": {
+      "appid": "4035300",
+      "name": "서유기런 WukongRun",
+      "store_url": "https://store.steampowered.com/app/4035300",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4042460": {
+      "appid": "4042460",
+      "name": "Tanks: 1985",
+      "store_url": "https://store.steampowered.com/app/4042460",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "409510": {
+      "appid": "409510",
+      "name": "Genesis Online",
+      "store_url": "https://store.steampowered.com/app/409510",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4120530": {
+      "appid": "4120530",
+      "name": "10CountAvoidance",
+      "store_url": "https://store.steampowered.com/app/4120530",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4155290": {
+      "appid": "4155290",
+      "name": "Nomadoss Chronicles",
+      "store_url": "https://store.steampowered.com/app/4155290",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4162160": {
+      "appid": "4162160",
+      "name": "新盗墓笔记ol",
+      "store_url": "https://store.steampowered.com/app/4162160",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4162630": {
+      "appid": "4162630",
+      "name": "MINOS: Home A-Labyrinth",
+      "store_url": "https://store.steampowered.com/app/4162630",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "418340": {
+      "appid": "418340",
+      "name": "RWBY: Grimm Eclipse",
+      "store_url": "https://store.steampowered.com/app/418340",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4227010": {
+      "appid": "4227010",
+      "name": "Cave Of Treats",
+      "store_url": "https://store.steampowered.com/app/4227010",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4234600": {
+      "appid": "4234600",
+      "name": "Stick Season",
+      "store_url": "https://store.steampowered.com/app/4234600",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "429480": {
+      "appid": "429480",
+      "name": "Vision Runner",
+      "store_url": "https://store.steampowered.com/app/429480",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4312480": {
+      "appid": "4312480",
+      "name": "RP2D Virtual Tabletop",
+      "store_url": "https://store.steampowered.com/app/4312480",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "433850": {
+      "appid": "433850",
+      "name": "Z1 Battle Royale",
+      "store_url": "https://store.steampowered.com/app/433850",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4345260": {
+      "appid": "4345260",
+      "name": "Masters of Magic",
+      "store_url": "https://store.steampowered.com/app/4345260",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4356430": {
+      "appid": "4356430",
+      "name": "NBA 2K27",
+      "store_url": "https://store.steampowered.com/app/4356430",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "436320": {
+      "appid": "436320",
+      "name": "Raw Data",
+      "store_url": "https://store.steampowered.com/app/436320",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "439440": {
+      "appid": "439440",
+      "name": "Of Carrots And Blood",
+      "store_url": "https://store.steampowered.com/app/439440",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "441350": {
+      "appid": "441350",
+      "name": "Assault Suit Leynos",
+      "store_url": "https://store.steampowered.com/app/441350",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "442500": {
+      "appid": "442500",
+      "name": "Age of Gladiators",
+      "store_url": "https://store.steampowered.com/app/442500",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "451060": {
+      "appid": "451060",
+      "name": "Wincars Racer",
+      "store_url": "https://store.steampowered.com/app/451060",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "453030": {
+      "appid": "453030",
+      "name": "The Fifth Expedition",
+      "store_url": "https://store.steampowered.com/app/453030",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "453710": {
+      "appid": "453710",
+      "name": "TableTop Soccer",
+      "store_url": "https://store.steampowered.com/app/453710",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "454540": {
+      "appid": "454540",
+      "name": "LuckCatchers",
+      "store_url": "https://store.steampowered.com/app/454540",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "455300": {
+      "appid": "455300",
+      "name": "Deuterium Wars",
+      "store_url": "https://store.steampowered.com/app/455300",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "455990": {
+      "appid": "455990",
+      "name": "Smash Pixel Racing",
+      "store_url": "https://store.steampowered.com/app/455990",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4571290": {
+      "appid": "4571290",
+      "name": "玄中记",
+      "store_url": "https://store.steampowered.com/app/4571290",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "465540": {
+      "appid": "465540",
+      "name": "Adventure World",
+      "store_url": "https://store.steampowered.com/app/465540",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4699430": {
+      "appid": "4699430",
+      "name": "The Birth Cry",
+      "store_url": "https://store.steampowered.com/app/4699430",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "486130": {
+      "appid": "486130",
+      "name": "Best Buds",
+      "store_url": "https://store.steampowered.com/app/486130",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "488430": {
+      "appid": "488430",
+      "name": "Galaxy in Turmoil",
+      "store_url": "https://store.steampowered.com/app/488430",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4898790": {
+      "appid": "4898790",
+      "name": "Crosstalk",
+      "store_url": "https://store.steampowered.com/app/4898790",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "491060": {
+      "appid": "491060",
+      "name": "League of Evil",
+      "store_url": "https://store.steampowered.com/app/491060",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "492150": {
+      "appid": "492150",
+      "name": "RPG World - Action RPG Maker",
+      "store_url": "https://store.steampowered.com/app/492150",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "493080": {
+      "appid": "493080",
+      "name": "Card Quest",
+      "store_url": "https://store.steampowered.com/app/493080",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "493320": {
+      "appid": "493320",
+      "name": "Killing Time",
+      "store_url": "https://store.steampowered.com/app/493320",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "4966620": {
+      "appid": "4966620",
+      "name": "This mountain? Got it from my gramps.",
+      "store_url": "https://store.steampowered.com/app/4966620",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "5028210": {
+      "appid": "5028210",
+      "name": "Granny Horror House",
+      "store_url": "https://store.steampowered.com/app/5028210",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "504300": {
+      "appid": "504300",
+      "name": "Gangs of Space",
+      "store_url": "https://store.steampowered.com/app/504300",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "512060": {
+      "appid": "512060",
+      "name": "Stay! Stay! Democratic People's Republic of Korea!",
+      "store_url": "https://store.steampowered.com/app/512060",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "5239620": {
+      "appid": "5239620",
+      "name": "Crazy Texas",
+      "store_url": "https://store.steampowered.com/app/5239620",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "528460": {
+      "appid": "528460",
+      "name": "Rogalia",
+      "store_url": "https://store.steampowered.com/app/528460",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "536280": {
+      "appid": "536280",
+      "name": "Disintegration",
+      "store_url": "https://store.steampowered.com/app/536280",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "544920": {
+      "appid": "544920",
+      "name": "Darwin Project",
+      "store_url": "https://store.steampowered.com/app/544920",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "554570": {
+      "appid": "554570",
+      "name": "Witanlore: Dreamtime",
+      "store_url": "https://store.steampowered.com/app/554570",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "583950": {
+      "appid": "583950",
+      "name": "Artifact Classic",
+      "store_url": "https://store.steampowered.com/app/583950",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "586210": {
+      "appid": "586210",
+      "name": "OVRdrop",
+      "store_url": "https://store.steampowered.com/app/586210",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "589500": {
+      "appid": "589500",
+      "name": "Shovel Knight: Shovel of Hope",
+      "store_url": "https://store.steampowered.com/app/589500",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "599900": {
+      "appid": "599900",
+      "name": "Tower Defense - Fantasy Tower Game",
+      "store_url": "https://store.steampowered.com/app/599900",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "603610": {
+      "appid": "603610",
+      "name": "AEGIS 2186",
+      "store_url": "https://store.steampowered.com/app/603610",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "605770": {
+      "appid": "605770",
+      "name": "Luna",
+      "store_url": "https://store.steampowered.com/app/605770",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "609360": {
+      "appid": "609360",
+      "name": "Gravity Garden",
+      "store_url": "https://store.steampowered.com/app/609360",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "618590": {
+      "appid": "618590",
+      "name": "Zombie Buster VR",
+      "store_url": "https://store.steampowered.com/app/618590",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "63500": {
+      "appid": "63500",
+      "name": "Swords and Soldiers HD",
+      "store_url": "https://store.steampowered.com/app/63500",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "640860": {
+      "appid": "640860",
+      "name": "Stone Rage",
+      "store_url": "https://store.steampowered.com/app/640860",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "644540": {
+      "appid": "644540",
+      "name": "Dies irae ~Amantes amentes~",
+      "store_url": "https://store.steampowered.com/app/644540",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "650820": {
+      "appid": "650820",
+      "name": "Psychic Isolation",
+      "store_url": "https://store.steampowered.com/app/650820",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "656730": {
+      "appid": "656730",
+      "name": "Block Robot Mini Survival Game",
+      "store_url": "https://store.steampowered.com/app/656730",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "658140": {
+      "appid": "658140",
+      "name": "Sakura Sakura",
+      "store_url": "https://store.steampowered.com/app/658140",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "658260": {
+      "appid": "658260",
+      "name": "BLUE REFLECTION",
+      "store_url": "https://store.steampowered.com/app/658260",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "661290": {
+      "appid": "661290",
+      "name": "Arizona Derby",
+      "store_url": "https://store.steampowered.com/app/661290",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "668630": {
+      "appid": "668630",
+      "name": "Tricolour Lovestory",
+      "store_url": "https://store.steampowered.com/app/668630",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "669580": {
+      "appid": "669580",
+      "name": "The Ultimatest Battle",
+      "store_url": "https://store.steampowered.com/app/669580",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "672310": {
+      "appid": "672310",
+      "name": "Kingdoms of Marazia: Classic",
+      "store_url": "https://store.steampowered.com/app/672310",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "673970": {
+      "appid": "673970",
+      "name": "MuX",
+      "store_url": "https://store.steampowered.com/app/673970",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "677210": {
+      "appid": "677210",
+      "name": "Gift To Humanity",
+      "store_url": "https://store.steampowered.com/app/677210",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "677620": {
+      "appid": "677620",
+      "name": "Splitgate",
+      "store_url": "https://store.steampowered.com/app/677620",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "6910": {
+      "appid": "6910",
+      "name": "Deus Ex: Game of the Year Edition",
+      "store_url": "https://store.steampowered.com/app/6910",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "692530": {
+      "appid": "692530",
+      "name": "Community Garden",
+      "store_url": "https://store.steampowered.com/app/692530",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "695360": {
+      "appid": "695360",
+      "name": "Veritex",
+      "store_url": "https://store.steampowered.com/app/695360",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "702680": {
+      "appid": "702680",
+      "name": "Wattam",
+      "store_url": "https://store.steampowered.com/app/702680",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "703880": {
+      "appid": "703880",
+      "name": "Swords and Soldiers 2 Shawarmageddon",
+      "store_url": "https://store.steampowered.com/app/703880",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "70400": {
+      "appid": "70400",
+      "name": "Recettear: An Item Shop's Tale",
+      "store_url": "https://store.steampowered.com/app/70400",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "70420": {
+      "appid": "70420",
+      "name": "Chantelise",
+      "store_url": "https://store.steampowered.com/app/70420",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "708580": {
+      "appid": "708580",
+      "name": "Exorcism of the Legion (Last Rites)",
+      "store_url": "https://store.steampowered.com/app/708580",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "719590": {
+      "appid": "719590",
+      "name": "Mesozoica",
+      "store_url": "https://store.steampowered.com/app/719590",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "719950": {
+      "appid": "719950",
+      "name": "Windows Mixed Reality for SteamVR",
+      "store_url": "https://store.steampowered.com/app/719950",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "720150": {
+      "appid": "720150",
+      "name": "Shikhondo(食魂徒) - Soul Eater",
+      "store_url": "https://store.steampowered.com/app/720150",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "741140": {
+      "appid": "741140",
+      "name": "Baldr Sky",
+      "store_url": "https://store.steampowered.com/app/741140",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "748980": {
+      "appid": "748980",
+      "name": "Tico",
+      "store_url": "https://store.steampowered.com/app/748980",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "751440": {
+      "appid": "751440",
+      "name": "VR Kanojo",
+      "store_url": "https://store.steampowered.com/app/751440",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "757600": {
+      "appid": "757600",
+      "name": "Hotel Transylvania 3: Monsters Overboard",
+      "store_url": "https://store.steampowered.com/app/757600",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "758150": {
+      "appid": "758150",
+      "name": "McRogue",
+      "store_url": "https://store.steampowered.com/app/758150",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "773520": {
+      "appid": "773520",
+      "name": "Refight: Burning Engine",
+      "store_url": "https://store.steampowered.com/app/773520",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "774661": {
+      "appid": "774661",
+      "name": "Filthy Frank Kart",
+      "store_url": "https://store.steampowered.com/app/774661",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "775620": {
+      "appid": "775620",
+      "name": "Fight or Flight",
+      "store_url": "https://store.steampowered.com/app/775620",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "796620": {
+      "appid": "796620",
+      "name": "X Mushrooms",
+      "store_url": "https://store.steampowered.com/app/796620",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "809830": {
+      "appid": "809830",
+      "name": "China VS Roman",
+      "store_url": "https://store.steampowered.com/app/809830",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "812810": {
+      "appid": "812810",
+      "name": "missed messages.",
+      "store_url": "https://store.steampowered.com/app/812810",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "826480": {
+      "appid": "826480",
+      "name": "VR Benchmark Kanojo",
+      "store_url": "https://store.steampowered.com/app/826480",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "843920": {
+      "appid": "843920",
+      "name": "Hungry Piggy vs Chicken",
+      "store_url": "https://store.steampowered.com/app/843920",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "844870": {
+      "appid": "844870",
+      "name": "KurtzPel",
+      "store_url": "https://store.steampowered.com/app/844870",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "857940": {
+      "appid": "857940",
+      "name": "Nature Calls",
+      "store_url": "https://store.steampowered.com/app/857940",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "864550": {
+      "appid": "864550",
+      "name": "Radiant One",
+      "store_url": "https://store.steampowered.com/app/864550",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "866420": {
+      "appid": "866420",
+      "name": "TANKS",
+      "store_url": "https://store.steampowered.com/app/866420",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "867420": {
+      "appid": "867420",
+      "name": "Andor - the Cards of Wonder",
+      "store_url": "https://store.steampowered.com/app/867420",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "871670": {
+      "appid": "871670",
+      "name": "Tomb Reader: TrapLand",
+      "store_url": "https://store.steampowered.com/app/871670",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "873370": {
+      "appid": "873370",
+      "name": "MDF",
+      "store_url": "https://store.steampowered.com/app/873370",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "873720": {
+      "appid": "873720",
+      "name": "Pac Adventures 3D",
+      "store_url": "https://store.steampowered.com/app/873720",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "876130": {
+      "appid": "876130",
+      "name": "VRGROUND : Crazy Farm",
+      "store_url": "https://store.steampowered.com/app/876130",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "887520": {
+      "appid": "887520",
+      "name": "Seat of War",
+      "store_url": "https://store.steampowered.com/app/887520",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "894610": {
+      "appid": "894610",
+      "name": "Hungry Kitty Donuts Mania",
+      "store_url": "https://store.steampowered.com/app/894610",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "906300": {
+      "appid": "906300",
+      "name": "Under One Wing",
+      "store_url": "https://store.steampowered.com/app/906300",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "907310": {
+      "appid": "907310",
+      "name": "World of Myths",
+      "store_url": "https://store.steampowered.com/app/907310",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "919240": {
+      "appid": "919240",
+      "name": "Happy Block",
+      "store_url": "https://store.steampowered.com/app/919240",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "930470": {
+      "appid": "930470",
+      "name": "Crimson Souls",
+      "store_url": "https://store.steampowered.com/app/930470",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "942270": {
+      "appid": "942270",
+      "name": "Kunoichi Tsubaki",
+      "store_url": "https://store.steampowered.com/app/942270",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "9480": {
+      "appid": "9480",
+      "name": "Saints Row 2",
+      "store_url": "https://store.steampowered.com/app/9480",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "950370": {
+      "appid": "950370",
+      "name": "Tactics \u0026 Strategy Master 2 :Princess of Holy Light",
+      "store_url": "https://store.steampowered.com/app/950370",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "966870": {
+      "appid": "966870",
+      "name": "SinVR",
+      "store_url": "https://store.steampowered.com/app/966870",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "975910": {
+      "appid": "975910",
+      "name": "HENTAI SHADOW",
+      "store_url": "https://store.steampowered.com/app/975910",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "987330": {
+      "appid": "987330",
+      "name": "Street Outlaws The List",
+      "store_url": "https://store.steampowered.com/app/987330",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "987850": {
+      "appid": "987850",
+      "name": "2084",
+      "store_url": "https://store.steampowered.com/app/987850",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    },
+    "995230": {
+      "appid": "995230",
+      "name": "FREEDIVER: Triton Down",
+      "store_url": "https://store.steampowered.com/app/995230",
+      "first_seen_at": "2026-12-16T14:47:40.790247Z",
+      "last_seen_at": "2026-12-16T14:47:40.790247Z"
+    }
+  }
+}

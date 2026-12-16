@@ -1,0 +1,67 @@
+name: Weekly Steam At-Risk Games Check
+
+on:
+  schedule:
+    # Runs every Monday at 00:00 UTC (08:00 UTC+8)
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: steam-at-risk-update
+  cancel-in-progress: false
+
+jobs:
+  update-at-risk-games:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Run unit tests
+        run: go test -v ./...
+
+      - name: Fetch Recommended at-risk games and update README
+        id: tracker
+        run: go run ./cmd/tracker -data-dir data -readme README.md -timeout 30s -retries 3
+
+      - name: Verify generated files
+        run: |
+          test -s README.md
+          jq -e '.total >= 0 and (.apps | type == "object")' data/known_apps.json > /dev/null
+          jq -e '.count >= 0 and (.games | type == "array")' data/new_apps.json > /dev/null
+
+      - name: Rollback working tree on failure
+        if: failure()
+        run: |
+          echo "Error detected! Rolling back tracked data files and README.md..."
+          git checkout -- data/ README.md 2>/dev/null || true
+          find data -name '.tmp-*' -delete 2>/dev/null || true
+
+      - name: Commit and push updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/known_apps.json data/new_apps.json README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          NEW_COUNT=$(jq -r '.count' data/new_apps.json)
+          git commit -m "chore: update at-risk recommended games (+${NEW_COUNT} new)"
+
+          if ! git push; then
+            echo "Push failed! Rolling back local commit..."
+            git reset --hard HEAD~1
+            exit 1
+          fi
