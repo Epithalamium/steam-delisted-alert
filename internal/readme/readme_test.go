@@ -32,7 +32,7 @@ func TestRender_WithGamesAndEscaping(t *testing.T) {
 	}
 
 	out := string(Render(snap))
-	if !strings.Contains(out, "| Game | AppID | Description | Estimate | Diff |") {
+	if !strings.Contains(out, "| Game | AppID | Description | Estimate |") {
 		t.Errorf("unexpected table header:\n%s", out)
 	}
 	if !strings.Contains(out, `[NBA 2K27 \| Deluxe \[Edition\]](https://store.steampowered.com/app/4356430)`) {
@@ -41,8 +41,8 @@ func TestRender_WithGamesAndEscaping(t *testing.T) {
 	if !strings.Contains(out, `Online services end \| soon ([Source](https://example.com/source))`) {
 		t.Errorf("expected escaped description with source link in README, got:\n%s", out)
 	}
-	if strings.Contains(out, "Released") || strings.Contains(out, "Posted") {
-		t.Errorf("Released/Posted columns should not be present:\n%s", out)
+	if strings.Contains(out, "Released") || strings.Contains(out, "Posted") || strings.Contains(out, "| Diff |") {
+		t.Errorf("Released/Posted/Diff columns should not be present:\n%s", out)
 	}
 }
 

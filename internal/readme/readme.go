@@ -25,8 +25,8 @@ func Render(snapshot store.NewAppsSnapshot) []byte {
 		return buf.Bytes()
 	}
 
-	buf.WriteString("| Game | AppID | Description | Estimate | Diff |\n")
-	buf.WriteString("| --- | :---: | --- | :---: | :---: |\n")
+	buf.WriteString("| Game | AppID | Description | Estimate |\n")
+	buf.WriteString("| --- | :---: | --- | :---: |\n")
 
 	for _, g := range snapshot.Games {
 		writeRow(&buf, g)
@@ -58,12 +58,11 @@ func writeRow(buf *bytes.Buffer, g scraper.Game) {
 
 	fmt.Fprintf(
 		buf,
-		"| %s | %s | %s | %s | %s |\n",
+		"| %s | %s | %s | %s |\n",
 		nameLink,
 		appIDLink,
 		desc,
 		fallbackDash(escapeMarkdownTableCell(g.Estimate)),
-		fallbackDash(escapeMarkdownTableCell(g.Diff)),
 	)
 }
 
